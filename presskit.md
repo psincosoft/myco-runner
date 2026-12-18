@@ -8,8 +8,8 @@
 | Developer | psinco., a software atelier from Luxembourg: Dawid Blachowski, with Claude, Anthropic's AI |
 | Platforms | MEGA65 (PAL); Commodore 64 Ultimate |
 | Version | 1.2, 18 December 2026 |
-| Price | free |
-| Download | [github.com/psincosoft/myco-runner/releases/latest](https://github.com/psincosoft/myco-runner/releases/latest) and the MEGA65 Filehost |
+| Price | free; pay what you want on itch.io |
+| Download | [github.com/psincosoft/myco-runner/releases/latest](https://github.com/psincosoft/myco-runner/releases/latest), the MEGA65 Filehost and [psinco.itch.io/myco-runner](https://psinco.itch.io/myco-runner) |
 | Contact | info@psinco.com |
 
 ## Description

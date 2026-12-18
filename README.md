@@ -15,6 +15,8 @@ Every game picture in it shows the MEGA65 edition and is rendered from the progr
 recorded from a machine; no person plays. Its last part is one uncut take of the game as it plays,
 on SKILLED.
 
+The trailer is also on the Psinco channel: [youtu.be/STsSEWFdxNM](https://youtu.be/STsSEWFdxNM).
+
 ## The files
 
 Each is on the [latest release](https://github.com/psincosoft/myco-runner/releases/latest).
