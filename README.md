@@ -25,7 +25,7 @@ Each is on the [latest release](https://github.com/psincosoft/myco-runner/releas
 | `MYCO-RUNNER-C64U.zip` | The Commodore 64 Ultimate edition: a disk image, its settings file and two notes, to be kept together | `68d6816b97e87d41c845412d9008d0fa74d8364b5015421f894fd3279ff37835` |
 | `Myco-Runner-booklet.pdf` | The instruction booklet for both editions, 80 pages | `686ffe4a6d6357879e62e1560eb8f75389f925e8ae5e621f040976a5a71e2653` |
 | `Myco-Runner-printables.pdf` | A poster, and a label and a sleeve for a 3.5-inch disk of the MEGA65 edition, to print yourself | `f0819a5549cef0461073a00efda1fe388c05bdb77d9a6ff87af0afa35ad1ff44` |
-| `myco-runner-day.mp3`, `myco-runner-night.mp3` | The game's tune in its day and its night mood | `41be0b14f65a6d03afa4a0e8a2600eb041a89bd050430b91e64e03a9afd5b550`, `1b251473a7e2a993a0b6643ff36adf3644b6943de0cb7b2bbc2234badb9b5d24` |
+| `myco-runner-day.mp3`, `myco-runner-night.mp3` | The game's tune in its day and its night mood | `7d9b6a937e4a60be4b9ae992eacc50dd47ef7bfab89fd0feaa15aefdf0e56ee3`, `45a26e5c5c8b2e78a1da03cc1ae11fdff14ada2ed71ddaca8eeea1b62a5dfbf3` |
 
 In the package, `MYCO-RUNNER-C64U.D64` has the SHA-256 `b0ee0c6d957843dac7355421f36720b781fd506859a2eddb678ce05cf9a66213` and `MYCO-RUNNER-C64U.cfg`
 `b6c173b055964abc9682b4e286bef21ebc1876245fe8430329d228aa65c4d2f6`.
