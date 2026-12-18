@@ -9,7 +9,7 @@
 | Platforms | MEGA65 (PAL); Commodore 64 Ultimate |
 | Version | 1.2, 18 December 2026 |
 | Price | free; pay what you want on itch.io |
-| Download | [github.com/psincosoft/myco-runner/releases/latest](https://github.com/psincosoft/myco-runner/releases/latest), the MEGA65 Filehost and [psinco.itch.io/myco-runner](https://psinco.itch.io/myco-runner) |
+| Download | [github.com/psincosoft/myco-runner/releases/latest](https://github.com/psincosoft/myco-runner/releases/latest), the [MEGA65 Filehost](https://files.mega65.org?id=a2ab6976-69fa-4c6d-bf29-6cdcd054bcda) and [psinco.itch.io/myco-runner](https://psinco.itch.io/myco-runner) |
 | Contact | info@psinco.com |
 
 ## Description

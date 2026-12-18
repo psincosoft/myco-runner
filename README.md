@@ -19,7 +19,9 @@ The trailer is also on the Psinco channel: [youtu.be/STsSEWFdxNM](https://youtu.
 
 ## The files
 
-Each is on the [latest release](https://github.com/psincosoft/myco-runner/releases/latest).
+Each is on the [latest release](https://github.com/psincosoft/myco-runner/releases/latest). The MEGA65 edition is also on the
+[MEGA65 Filehost](https://files.mega65.org?id=a2ab6976-69fa-4c6d-bf29-6cdcd054bcda), and both editions are on
+[itch.io](https://psinco.itch.io/myco-runner), pay what you want.
 
 | File | What it is | SHA-256 |
 |---|---|---|
