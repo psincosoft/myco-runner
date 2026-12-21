@@ -46,6 +46,9 @@ none is a recording.
 - [The cover](docs/myco-runner-cover.png), drawn by the game's own drawing code
 - [The trailer, with sound](docs/myco-runner-trailer.mp4): its game pictures show the MEGA65
   edition, rendered from the program's model; not a recording of the machine, and no person plays
+- [The trailer of the Commodore 64 Ultimate edition, with sound](docs/myco-runner-c64u-trailer.mp4): the same
+  film, its game pictures showing that edition, rendered from the program's model; not a recording of the machine,
+  and no person plays; its sound is the MEGA65 trailer's
 
 ## Credits
 

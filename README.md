@@ -17,6 +17,11 @@ on SKILLED.
 
 The trailer is also on the Psinco channel: [youtu.be/STsSEWFdxNM](https://youtu.be/STsSEWFdxNM).
 
+The trailer of the Commodore 64 Ultimate edition, 70 seconds, with sound:
+[docs/myco-runner-c64u-trailer.mp4](docs/myco-runner-c64u-trailer.mp4). The same film: its game pictures show that
+edition and are rendered from the program's model, not recorded from a machine, and its first play shows the whole
+screen. Its sound is the MEGA65 trailer's.
+
 ## The files
 
 Each is on the [latest release](https://github.com/psincosoft/myco-runner/releases/latest). The MEGA65 edition is also on the
