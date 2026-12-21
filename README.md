@@ -22,6 +22,8 @@ The trailer of the Commodore 64 Ultimate edition, 70 seconds, with sound:
 edition and are rendered from the program's model, not recorded from a machine, and its first play shows the whole
 screen. Its sound is the MEGA65 trailer's.
 
+That trailer is also on the Psinco channel: [youtu.be/Fq6tPsdLvjM](https://youtu.be/Fq6tPsdLvjM).
+
 ## The files
 
 Each is on the [latest release](https://github.com/psincosoft/myco-runner/releases/latest). The MEGA65 edition is also on the
