@@ -176,6 +176,8 @@ without input, the title dims until the next key.
 - **The instruction booklet** (`Myco-Runner-booklet.pdf`, 80 pages, A5): both editions, from the
   first run to every number in the game, with the Mycopedia's fourteen plates and a card to keep by
   each machine.
+- **The MEGA65 card** ([docs/Myco-Runner-MEGA65-card.pdf](docs/Myco-Runner-MEGA65-card.pdf), one
+  page, A5): the booklet's card for the MEGA65, as a file of its own.
 - **The printables** (`Myco-Runner-printables.pdf`, three pages: two A4, and the poster at A3, which
   also prints at A4): a poster of the way home, and a
   label and a sleeve for a 3.5-inch disk of the MEGA65 edition. psinco. sells no disks: they dress a
